@@ -1,6 +1,6 @@
 # 🗽 TOP 10 GitHub Certifications - Americas
 
-> Last updated: November 15, 2026 at 00:37 UTC
+> Last updated: November 18, 2026 at 00:37 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -24,10 +24,10 @@
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
 | 🥇 #1 | Avanade | 352 | 42 |
-| 🥈 #2 | Microsoft | 151 | 79 |
+| 🥈 #2 | Microsoft | 152 | 79 |
 | 🥉 #3 | Xebia | 149 | 17 |
 | #4 | Tata Consultancy Services | 54 | 30 |
-| #5 | GitHub | 48 | 17 |
+| #5 | GitHub | 49 | 18 |
 
 ---
 
@@ -35,8 +35,8 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | United States | 3540 | 2475 |
-| 🥈 #2 | Brazil | 2149 | 1511 |
+| 🥇 #1 | United States | 3544 | 2476 |
+| 🥈 #2 | Brazil | 2153 | 1512 |
 | 🥉 #3 | Canada | 729 | 542 |
 | #4 | Mexico | 587 | 444 |
 | #5 | Peru | 502 | 414 |
@@ -45,8 +45,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 6,484
-- **Total Badges Earned**: 8,839
+- **Total Certified Users**: 6,486
+- **Total Badges Earned**: 8,846
 - **Average Badges per User**: 1.36
 - **Highest Badge Count**: 25
 
@@ -58,8 +58,8 @@ The following countries have data that was not updated in the last run:
 
 | Country | Last Updated | Hours Old |
 |---------|--------------|-----------|
-| Belarus | 2026-09-06 02:35 UTC | 1678h |
-| Cuba | 2026-09-06 02:35 UTC | 1678h |
+| Belarus | 2026-09-06 02:35 UTC | 1750h |
+| Cuba | 2026-09-06 02:35 UTC | 1750h |
 
 ---
 
