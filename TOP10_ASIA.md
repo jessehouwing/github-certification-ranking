@@ -1,6 +1,6 @@
 # � TOP 10 GitHub Certifications - Asia
 
-> Last updated: November 25, 2026 at 00:38 UTC
+> Last updated: November 29, 2026 at 00:37 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -24,9 +24,9 @@
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
 | 🥇 #1 | Canarys Automations Limited | 544 | 39 |
-| 🥈 #2 | Tata Consultancy Services | 400 | 250 |
+| 🥈 #2 | Tata Consultancy Services | 398 | 249 |
 | 🥉 #3 | Accenture | 200 | 182 |
-| #4 | Cognizant | 118 | 95 |
+| #4 | Cognizant | 119 | 96 |
 | #5 | Wipro | 115 | 83 |
 
 ---
@@ -35,8 +35,8 @@
 
 | Rank | Country | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
-| 🥇 #1 | India | 20092 | 16605 |
-| 🥈 #2 | Japan | 530 | 371 |
+| 🥇 #1 | India | 20126 | 16617 |
+| 🥈 #2 | Japan | 535 | 372 |
 | 🥉 #3 | Sri Lanka | 303 | 284 |
 | #4 | Singapore | 299 | 251 |
 | #5 | China | 238 | 221 |
@@ -45,8 +45,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 18,780
-- **Total Badges Earned**: 22,744
+- **Total Certified Users**: 18,793
+- **Total Badges Earned**: 22,783
 - **Average Badges per User**: 1.21
 - **Highest Badge Count**: 24
 
@@ -58,8 +58,8 @@ The following countries have data that was not updated in the last run:
 
 | Country | Last Updated | Hours Old |
 |---------|--------------|-----------|
-| Belarus | 2026-09-06 02:35 UTC | 1918h |
-| Cuba | 2026-09-06 02:35 UTC | 1918h |
+| Belarus | 2026-09-06 02:35 UTC | 2014h |
+| Cuba | 2026-09-06 02:35 UTC | 2014h |
 
 ---
 
