@@ -1,4 +1,17 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Daniel,,Rodriguez Zamora,1,/users/daniel-rodriguez-zamora/badges,
+Samuel,Pineda,Gasca,1,/users/samuel-pineda-gasca/badges,bSide Consulting
+Ernesto,,Martínez García,7,/users/ernesto-martinez-garcia/badges,
+Jorge,,Linares,1,/users/jorge-linares.ab35dcde/badges,
+Nicolas,,Porto,1,/users/nicolas-porto.bcb236db/badges,
+Julien,,Rousselet,1,/users/julien-rousselet/badges,
+ALDER,,LOPEZ CERDA,1,/users/alder-lopez-cerda/badges,
+Adrian,,Alpizar,1,/users/adrian-alpizar.26959424/badges,
+Martin,,Valenzuela,1,/users/martin-valenzuela.71bab849/badges,EPAM
+Ramur,,Diaz,1,/users/ramur-diaz.9f3bf338/badges,
+José Manuel,,Reyes,1,/users/jose-manuel-reyes/badges,
+Arturo,,Rendon Cruz,2,/users/arturo-rendon-cruz/badges,NEORIS
+Alfonso,,Cias,1,/users/alfonso-cias/badges,
 Jorge Luiz,,Gómez Salazar,1,/users/jorge-luiz-gomez-salazar.f4063bd6/badges,
 JUAN,,RAZO BOKER,1,/users/juan-razo-boker/badges,
 Xochitl,,Leija,1,/users/xochitl-leija/badges,NEORIS
@@ -12,7 +25,7 @@ Felipe,,Romero,1,/users/felipe-romero.e4465206/badges,
 Samuel,,Mendez,1,/users/samuel-mendez.4bd0517b/badges,
 Juan Carlos,,Ganzo Dominguez,2,/users/juan-carlos-ganzo-dominguez/badges,BSide
 Julio Cesar,,Espinosa Mosqueda,2,/users/julio-cesar-espinosa-mosqueda.10a739d9/badges,
-ALVARO ISRAEL,,RUIZ RIVERA,2,/users/alvaro-israel-ruiz-rivera/badges,Neoris
+ALVARO ISRAEL,,RUIZ RIVERA,2,/users/alvaro-israel-ruiz-rivera/badges,EPAM
 Alejandro,,Serrano,2,/users/alejandro-serrano.aab18d01/badges,
 Andres,,De La Torre Villa,2,/users/andres-de-la-torre-villa.a164a91f/badges,
 Mario,,Tristan,2,/users/mario-tristan/badges,Slalom
@@ -304,7 +317,6 @@ Paul,,Furlan,2,/users/paul-furlan/badges,
 Ismael,,Rios,2,/users/ismael-rios.c0250522/badges,
 Jose,,Luna,3,/users/jose-luna.668460a9/badges,Softtek
 Jorge,,Aguado,1,/users/jorge-aguado.af120df6/badges,
-Arturo,,Rendon Cruz,1,/users/arturo-rendon-cruz/badges,NEORIS
 RODRIGO,,TOVAR GOMEZ,1,/users/rodrigo-tovar-gomez/badges,
 Ramón,,Solorio,2,/users/ramon-solorio/badges,Microsoft
 Javier,,Garcia Chavez,1,/users/javier-garcia-chavez/badges,KPMG Technology Services Americas

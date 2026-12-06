@@ -1,4 +1,23 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Gaëtan,,PARISSE,1,/users/gaetan-parisse/badges,Accenture
+Cedric,,KI,1,/users/cedric-ki/badges,Deloitte France
+Eric,,Bouguen,1,/users/eric-bouguen.b6695dc5/badges,
+Guillaume,,NURDIN,1,/users/guillaume-nurdin.d5f6f1e3/badges,
+Hakan,,Altinbasak,1,/users/hakan-altinbasak.44390ef5/badges,
+Thibaut,,FILIPE,1,/users/thibaut-filipe.ef8efe2f/badges,
+Ludovic,,Hezon,1,/users/ludovic-hezon.aed0431a/badges,
+Aimery,,THOMAS,1,/users/aimery-thomas/badges,
+Pascal,,Lebouc,1,/users/pascal-lebouc/badges,
+Edouard,,Lelong,1,/users/edouard-lelong/badges,Cellenza
+Eric,,MORELE,1,/users/eric-morele/badges,
+Chadia,,Hassouni,1,/users/chadia-hassouni/badges,
+Mohamed,,ABDENNEBI,1,/users/mohamed-abdennebi.b2ffe283/badges,
+Florian Henri Marie,,Latapie,1,/users/florian-henri-marie-latapie/badges,
+Thibault,,Gibard,1,/users/thibault-gibard/badges,Devoteam
+Wafaa,,TOUNZI,6,/users/wafaa-tounzi/badges,
+Adama,,adama.siby@gmail.com,1,/users/adama-adama-siby-gmail-com/badges,
+Jean-Baptiste,,Fichen,1,/users/jean-baptiste-fichen.dceecebc/badges,
+eric,,gourmelen,1,/users/eric-gourmelen/badges,Arrow ECS
 Alexandre,,Nédélec,4,/users/alexandre-nedelec.6df584c5/badges,
 Isabelle,,LE GARLES,1,/users/isabelle-le-garles/badges,
 Rémi,,Sorlin,1,/users/remi-sorlin.11c4036a/badges,
@@ -13,7 +32,6 @@ Lucas,,Ladreyt,4,/users/lucas-ladreyt.5f38abc4/badges,
 Ibrahima,,MBODJI,2,/users/ibrahima-mbodji/badges,Avanade
 Aurelien,,TOURNIER,2,/users/aurelien-tournier.abef8152/badges,
 Marvin,,Pedron,2,/users/marvin-pedron/badges,
-Wafaa,,TOUNZI,5,/users/wafaa-tounzi/badges,
 Julie,,Quach,1,/users/julie-quach.87dd0a4a/badges,
 Kévin,,Péricart,1,/users/kevin-pericart/badges,
 Romain,,LE DISEZ,1,/users/romain-le-disez/badges,
@@ -87,7 +105,7 @@ Zeyna-Misra,,Avoma-Yi-Rossatanga Rignault,1,/users/zeyna-misra-avoma-yi-rossatan
 Elouan,,Teissere,1,/users/elouan-teissere/badges,
 Aboubakar,,Saly,1,/users/aboubakar-saly/badges,EPITA
 Jules,,Vialas,1,/users/jules-vialas/badges,
-Van-Thanh-Tu,,NGUYEN,1,/users/van-thanh-tu-nguyen/badges,Avanade
+Van-Thanh-Tu,,NGUYEN,2,/users/van-thanh-tu-nguyen/badges,Avanade
 Baptiste,,Saltel,1,/users/baptiste-saltel/badges,
 Thibault,,Gauthier,1,/users/thibault-gauthier/badges,
 Salma,,Ettafs,1,/users/salma-ettafs/badges,
