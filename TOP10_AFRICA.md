@@ -1,6 +1,6 @@
 # 🦁 TOP 10 GitHub Certifications - Africa
 
-> Last updated: December 06, 2026 at 00:34 UTC
+> Last updated: December 09, 2026 at 00:40 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -55,8 +55,8 @@ The following countries have data that was not updated in the last run:
 
 | Country | Last Updated | Hours Old |
 |---------|--------------|-----------|
-| Belarus | 2026-09-06 02:35 UTC | 2181h |
-| Cuba | 2026-09-06 02:35 UTC | 2181h |
+| Belarus | 2026-09-06 02:35 UTC | 2254h |
+| Cuba | 2026-09-06 02:35 UTC | 2254h |
 
 ---
 
