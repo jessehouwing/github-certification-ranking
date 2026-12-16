@@ -1,6 +1,6 @@
 # 🇧🇷 TOP 10 GitHub Certifications - Brazil
 
-> Last updated: December 16, 2026 at 11:34 UTC
+> Last updated: December 16, 2026 at 20:58 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -33,8 +33,8 @@
 
 ## 📊 Statistics
 
-- **Total Certified Users**: 1,552
-- **Total Badges Earned**: 2,273
+- **Total Certified Users**: 1,553
+- **Total Badges Earned**: 2,274
 - **Average Badges per User**: 1.46
 - **Highest Badge Count**: 26
 
