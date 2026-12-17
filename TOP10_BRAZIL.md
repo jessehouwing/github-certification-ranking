@@ -1,6 +1,6 @@
 # 🇧🇷 TOP 10 GitHub Certifications - Brazil
 
-> Last updated: December 16, 2026 at 20:58 UTC
+> Last updated: December 17, 2026 at 08:21 UTC
 
 ## 🏆 Top 10 GitHub Certifications Leaders
 
@@ -24,7 +24,7 @@
 | Rank | Company | Total Badges | Certified Users |
 |------|---------|--------------|-----------------|
 | 🥇 #1 | Avanade | 372 | 37 |
-| 🥈 #2 | ilegra | 41 | 4 |
+| 🥈 #2 | ilegra | 40 | 4 |
 | 🥉 #3 | Microsoft | 31 | 13 |
 | #4 | TD SYNNEX | 26 | 1 |
 | #5 | NTT DATA | 22 | 8 |
@@ -34,7 +34,7 @@
 ## 📊 Statistics
 
 - **Total Certified Users**: 1,553
-- **Total Badges Earned**: 2,274
+- **Total Badges Earned**: 2,273
 - **Average Badges per User**: 1.46
 - **Highest Badge Count**: 26
 

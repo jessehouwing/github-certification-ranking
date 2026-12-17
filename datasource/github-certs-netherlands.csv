@@ -1,4 +1,6 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Hans,,Bakker,3,/users/hansmbakker/badges,Xebia
+Jesse,,Swart,2,/users/jesse-swart/badges,Xebia
 Marcel,,de Vries,2,/users/marcel-de-vries.0c79b3ff/badges,
 Fokko,,Veegens,17,/users/fokko-veegens/badges,Xebia
 Rene,,van Osnabrugge,7,/users/rene-van-osnabrugge.8e35eff3/badges,Xebia
@@ -8,7 +10,7 @@ Jesse,,Houwing,27,/users/jessehouwing/badges,Xebia
 Virginia,,Hamra,11,/users/virginia-hamra-2/badges,Xebia
 Liuba,,Gonta,3,/users/liuba-gonta/badges,Xebia
 Jasper,,Gilhuis,4,/users/jasper-gilhuis/badges,
-Sander,,Trijssenaar,1,/users/trijssenaar/badges,Xebia
+Sander,,Trijssenaar,2,/users/trijssenaar/badges,Xebia
 Dennis,,Thie,19,/users/dennisthie/badges,Xebia
 Peter,,Szekeli,24,/users/peter-szekeli/badges,Xebia
 Raymond,,Splinter,23,/users/raymond-splinter/badges,Xebia
@@ -20,7 +22,7 @@ Rutger,,Buiteman,3,/users/rutger-buiteman/badges,Xebia
 Hendrik,,Bruinsma,15,/users/hbruinsma/badges,Xebia
 Rob,,Bos,24,/users/rob-bos/badges,Xebia
 Erik,,Oppedijk,8,/users/erik-oppedijk/badges,Xebia
-Alexandru,,Lazarescu,19,/users/alexandru-lazarescu/badges,Xebia
+Alexandru,,Lazarescu,20,/users/alexandru-lazarescu/badges,Xebia
 jeanpaul,,keybets,1,/users/jeanpaul-keybets/badges,
 Fabian,,Biesheuvel,22,/users/fabian-biesheuvel/badges,Delta-N
 Douwe,,van de Ruit,1,/users/douwe-van-de-ruit.ad23de50/badges,
@@ -317,7 +319,6 @@ Nitin,,Bhushan,1,/users/nitin-bhushan.6ec7d2df/badges,
 Paul,,van der Ende,1,/users/paul-van-der-ende/badges,
 Dylan,,Prins,1,/users/dylan-prins.406f3945/badges,
 Hugo,,ter Doest,1,/users/hugo-ter-doest/badges,
-Jesse,,Swart,1,/users/jesse-swart/badges,Xebia
 Dominik,,Bernert,0,/users/dominik-bernert/badges,
 Jean,,Helie,1,/users/jean-helie/badges,GitHub
 Rodrigo,,Moreirao,1,/users/rodrigo-moreirao/badges,
