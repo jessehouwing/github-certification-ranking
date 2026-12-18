@@ -1,8 +1,13 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Alexandru,,Lazarescu,21,/users/alexandru-lazarescu/badges,Xebia
+Tijmen,,van de Kamp,1,/users/tijmenvdk/badges,
+Joas,,de Groot,27,/users/joas707/badges,Xebia
+Darrel,,Ronald,1,/users/darrel-ronald/badges,
+Fokko,,Veegens,18,/users/fokko-veegens/badges,Xebia
+Anne,,Meijer,21,/users/anne-meijer/badges,Xebia
 Hans,,Bakker,3,/users/hansmbakker/badges,Xebia
 Jesse,,Swart,2,/users/jesse-swart/badges,Xebia
 Marcel,,de Vries,2,/users/marcel-de-vries.0c79b3ff/badges,
-Fokko,,Veegens,17,/users/fokko-veegens/badges,Xebia
 Rene,,van Osnabrugge,7,/users/rene-van-osnabrugge.8e35eff3/badges,Xebia
 Matthijs,,van der Veer,4,/users/matthijsvdveer/badges,Xebia
 Bas,,van de Sande,9,/users/bas-van-de-sande/badges,Xebia
@@ -22,7 +27,6 @@ Rutger,,Buiteman,3,/users/rutger-buiteman/badges,Xebia
 Hendrik,,Bruinsma,15,/users/hbruinsma/badges,Xebia
 Rob,,Bos,24,/users/rob-bos/badges,Xebia
 Erik,,Oppedijk,8,/users/erik-oppedijk/badges,Xebia
-Alexandru,,Lazarescu,20,/users/alexandru-lazarescu/badges,Xebia
 jeanpaul,,keybets,1,/users/jeanpaul-keybets/badges,
 Fabian,,Biesheuvel,22,/users/fabian-biesheuvel/badges,Delta-N
 Douwe,,van de Ruit,1,/users/douwe-van-de-ruit.ad23de50/badges,
@@ -62,8 +66,6 @@ Patriek,,van Dorp,3,/users/patriek-van-dorp.6f60d575/badges,
 Justin,,Bonefaas,9,/users/justin-bonefaas.66bf6b76/badges,
 Johan,,van der Hoeven,7,/users/johan-van-der-hoeven/badges,Delta-N
 Clemens,,Clemens.Reijnen@Sogeti.com,2,/users/clemens-clemens-reijnen-sogeti-com/badges,
-Joas,,de Groot,25,/users/joas707/badges,Xebia
-Anne,,Meijer,20,/users/anne-meijer/badges,Xebia
 Gerrit Johannes,,de Graaf,3,/users/gerrit-johannes-de-graaf/badges,Microsoft
 Joost,,Voskuil,25,/users/joost-voskuil/badges,Delta-N
 Brent,,Beer,0,/users/brent-beer.4ee43dc3/badges,GitHub
