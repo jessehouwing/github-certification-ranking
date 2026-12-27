@@ -1,4 +1,5 @@
 first_name,middle_name,last_name,badge_count,profile_url,company
+Martijn,,Mulder,3,/users/martijn-mulder-sogeti/badges,
 Alexandru,,Lazarescu,21,/users/alexandru-lazarescu/badges,Xebia
 Tijmen,,van de Kamp,1,/users/tijmenvdk/badges,
 Joas,,de Groot,27,/users/joas707/badges,Xebia
@@ -52,7 +53,6 @@ Gopal,,Ramachandran,1,/users/goposky/badges,
 Jorijn,,de Munnik,1,/users/jorijn-de-munnik/badges,TD SYNNEX
 Roelant,,Dieben,3,/users/roelant-dieben/badges,Sopra Steria
 Peter,,Rombouts,2,/users/peter-rombouts/badges,
-Martijn,,Mulder,2,/users/martijn-mulder-sogeti/badges,
 John,de,Keijzer,2,/users/jdekeijzer/badges,SSC-ICT
 Guillermo,,Martinez,1,/users/guillermo-martinez.98c216a2/badges,
 Florian,,Rinnofner,3,/users/florian-rinnofner/badges,
@@ -136,7 +136,7 @@ Shatabdi,,Barua,1,/users/shatabdi-barua.5991f918/badges,
 Calvin,,Vriends,1,/users/calvin-vriends/badges,GustoMSC / NOV
 Dennis,,Schouwenaars,1,/users/dennis-schouwenaars/badges,
 Almar,,Gemmel,1,/users/almar-gemmel/badges,TrueFullstaq
-Cas,,Olischläger,1,/users/cas-olischlager/badges,
+Cas,,Olischläger,2,/users/cas-olischlager/badges,
 Jesse,,Lootsma,2,/users/jesse-lootsma/badges,
 Robert,,Durrant,1,/users/robert-durrant.ab6fb366/badges,
 Florian,,de Vries,3,/users/florian-de-vries/badges,
